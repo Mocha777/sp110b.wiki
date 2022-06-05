@@ -4,8 +4,10 @@
 ## 前言
 因為自己偶爾會在網路平台上進行直播，因此對於一場直播是如何被建立的感到興趣因此選擇這主題來進行研究。
 
-## 直播架構原理 圖片來源:https://ithelp.ithome.com.tw/articles/10208242
+## 直播架構原理 
+圖片來源:https://ithelp.ithome.com.tw/articles/10208242
 ![image](https://user-images.githubusercontent.com/46275486/172035658-f9cb190f-af82-4021-bd98-d75298053d9a.png)
+
 [安裝node.js跟設定npm](https://ithelp.ithome.com.tw/articles/10234060)
 
 ## 程式碼
@@ -49,3 +51,6 @@
 最後完成畫面:
 ![image](https://user-images.githubusercontent.com/46275486/172036115-a19a1fbd-13ff-459f-9228-0e8b6bbd3981.png)
 
+##參考教學
+* https://ithelp.ithome.com.tw/articles/10208242
+* https://ithelp.ithome.com.tw/articles/10234060
