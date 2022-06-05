@@ -47,3 +47,5 @@
 `ffmpeg -re -i mocha.mp4 -c copy -f flv rtmp://localhost/live/mark`
 
 最後完成畫面:
+![image](https://user-images.githubusercontent.com/46275486/172036115-a19a1fbd-13ff-459f-9228-0e8b6bbd3981.png)
+
